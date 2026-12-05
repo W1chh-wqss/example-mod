@@ -1,17 +1,21 @@
 {
 	"geode": "5.11.2",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
-	"id": "w1chh.first_mod",
-	"name": "My First Mod",
+	"id": "w1chh.practice_no_mirror",
+	"name": "Practice Normal Music & No Mirror",
 	"version": "1.0.0",
 	"developer": "W1chh",
-	"description": "$MOD_DESCRIPTION",
-	"dependencies": {
-		"geode.node-ids": ">=1.23.3"
+	"settings": {
+		"disable-mirror": {
+			"name": "Disable Mirror Portals",
+			"description": "Disables mirror portal flip effect even outside practice mode.",
+			"type": "bool",
+			"default": true
+		}
 	}
 }
