@@ -10,6 +10,7 @@
 	"name": "Practice Normal Music & No Mirror",
 	"version": "1.0.0",
 	"developer": "W1chh",
+	"description": "Keeps normal level music in practice mode and lets you toggle mirror portals.",
 	"settings": {
 		"disable-mirror": {
 			"name": "Disable Mirror Portals",
